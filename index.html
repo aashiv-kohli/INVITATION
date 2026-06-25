@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#7b1113" />
+  <meta name="description" content="Digital invitation for New Home Opening and Balaji Ki Chowki by Taneja Family on 4 July 2026." />
+  <title>New Home Opening | Taneja Family</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <audio id="bhajanAudio" autoplay loop preload="auto" playsinline>
+    <source src="balaji-bhajan.mp3" type="audio/mpeg" />
+  </audio>
+
+  <div class="sound-status" id="soundStatus" aria-live="polite">Bhajan will start automatically</div>
+
+  <main class="page-shell">
+    <section class="invite-card" aria-labelledby="main-title">
+      <div class="corner-glow corner-glow-left" aria-hidden="true"></div>
+      <div class="corner-glow corner-glow-right" aria-hidden="true"></div>
+
+      <header class="hero-section">
+        <div class="floral-top" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+
+        <div class="temple-mark" aria-hidden="true">
+          <div class="arch">
+            <div class="tilak"></div>
+            <div class="deity-base"></div>
+          </div>
+        </div>
+
+        <p class="eyebrow">Auspicious Invitation</p>
+        <h1 id="main-title">गृह प्रवेश<br class="mobile-break" /> </h1>
+        <p class="hero-copy">
+          With the divine blessings of <strong>Lord Balaji</strong>, we warmly invite you to join us for the auspicious opening of our new home.
+        </p>
+      </header>
+
+      <section class="countdown-panel" aria-label="Event countdown">
+        <p class="panel-label">Celebration begins in</p>
+        <div class="countdown-grid" id="countdown">
+          <div><strong id="days">00</strong><span>Days</span></div>
+          <div><strong id="hours">00</strong><span>Hours</span></div>
+          <div><strong id="minutes">00</strong><span>Minutes</span></div>
+          <div><strong id="seconds">00</strong><span>Seconds</span></div>
+        </div>
+      </section>
+
+      <section class="details-grid" aria-label="Invitation details">
+        <article class="detail-card">
+          <span class="icon" aria-hidden="true">📅</span>
+          <p>Date</p>
+          <strong>4 July 2026</strong>
+        </article>
+        <article class="detail-card">
+          <span class="icon" aria-hidden="true">🪔</span>
+          <p>Balaji Ki Chowki</p>
+          <strong>7:30 PM onwards</strong>
+        </article>
+        <article class="detail-card">
+          <span class="icon" aria-hidden="true">📍</span>
+          <p>Venue</p>
+          <strong>78 Maharaja Garden</strong>
+        </article>
+        <article class="detail-card">
+          <span class="icon" aria-hidden="true">☎</span>
+          <p>Contact</p>
+          <strong>9814366248</strong>
+        </article>
+      </section>
+
+      <section class="location-section" aria-label="Location QR and actions">
+        <div class="location-copy">
+          <p class="section-kicker">Location Access</p>
+          <h2>Scan for Location</h2>
+          <p>QR code se direct location open ho jayegi.</p>
+         
+        </div>
+        <figure class="qr-card">
+          <img src="location.png" alt="QR code for location of 78 Maharaja Garden" />
+          <figcaption>Scan Location QR</figcaption>
+        </figure>
+      </section>
+
+      <section class="blessing-section" aria-label="Blessing note">
+        <div class="diya" aria-hidden="true"><span></span></div>
+        <p>“Your presence and blessings will make this occasion truly special.”</p>
+        <strong>Regards, Taneja Family</strong>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
